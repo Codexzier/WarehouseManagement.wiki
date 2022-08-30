@@ -1,0 +1,2 @@
+Mit dem Start der Anwendung wird als erstes ein Logo eingeblendet, das nach kurzer Zeit wieder ausgeblendet wird.
+Während das Logo noch zu sehen ist, wird im Hintergrund die Liste bereits angelegter Sachen geladen.
