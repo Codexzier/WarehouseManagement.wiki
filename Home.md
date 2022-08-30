@@ -1,7 +1,7 @@
 * [[Was kann die Anwendung|WasKannDieAnwendungPage]]
 * [[Einleitung|EinleitungPage]]
 > - [[Hintergrund|HintergrundPage]]
-* [[Start Seite|StartSeitePage]]
+* [[Start Seite|Start-Seite]]
 > - [[Grundrahmen|GrundrahmenPage]]
 > - [[Übersichtsliste|UebersichtslistePage]]
 > - [[Suche|SuchePage]]
