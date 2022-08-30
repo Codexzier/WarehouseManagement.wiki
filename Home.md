@@ -12,4 +12,6 @@
 > - [[Vorlage verwenden|VorlageVerwendenPage]]
 > - [[Eigene Vorlage verwenden|EigeneVorlageVerwendenPage]]
 * [[Sache bearbeiten|SacheBearbeitenPage]]
+> - [[Optionale Felder hinzufügen|OptionaleFelderHinzufuegenPage]]
 * [[Sache archivieren|SacheArchivierenPage]]
+> - [[Sache wiederherstellen|SacheWiederherstellen]]
