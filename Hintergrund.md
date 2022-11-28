@@ -1,0 +1,1 @@
+Ursprünglich hatte das Entwickeln von neuen Tools oft bei mir den Nachteil, dass ich gleiche Inhalte immer neu entwickelt habe. Mal besser, mal pragmatischer gelöst. Ein Teil habe ich bereits als Nuget Paket ausgelagert und eine Vorlage, die auf die Grundlagen meines Application Frameworks setzt.
