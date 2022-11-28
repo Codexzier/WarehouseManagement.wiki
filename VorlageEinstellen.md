@@ -1,0 +1,1 @@
+Wichtiges Element zum eigenen Artikel Bestandspflege durch selbst definierte Eingabe Formulare.
