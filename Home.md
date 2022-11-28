@@ -15,3 +15,5 @@
 > - [[Optionale Felder hinzufügen|Optionale Felder hinzufuegen]]
 * [[Sache archivieren|Sache archivieren]]
 > - [[Sache wiederherstellen|Sache wiederherstellen]]
+* [[Berechtigungssystem|Berechtigungssystem]]
+> - [[Benutzer einrichten|Benutzer einrichten]]
