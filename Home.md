@@ -4,7 +4,7 @@
 * [[Start Seite|Start-Seite]]
   * [[Grundrahmen|Grundrahmen]]
   * [[Übersichtsliste|Uebersichtsliste]]
-> - [[Suche|Suche]]
+  * [[Suche|Suche]]
 * [[Vorlage Einstellen|VorlageEinstellen]]
 > - [[Basisfelder|Basisfelder]]
 > - [[Optionale Felder|Optionale Felder]]
