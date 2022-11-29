@@ -1,6 +1,6 @@
 * [[Was kann die Anwendung|Was kann die Anwendung]]
 * [[Einleitung|Einleitung]]
-> - [[Hintergrund|Hintergrund]]
+  * [[Hintergrund|Hintergrund]]
 * [[Start Seite|Start-Seite]]
 > - [[Grundrahmen|Grundrahmen]]
 > - [[Übersichtsliste|Uebersichtsliste]]
